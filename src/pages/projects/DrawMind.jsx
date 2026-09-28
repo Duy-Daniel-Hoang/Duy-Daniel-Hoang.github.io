@@ -152,7 +152,7 @@ export default function DrawMind() {
             <div className="impact-list">
               <div className="impact-item">
                 <div className="impact-mark">▸</div>
-                <div className="impact-text">Detecting and segmenting a complex drawing by hand took an engineer around 30 minutes; the same task now takes under 15 seconds.</div>
+                <div className="impact-text">Detecting and segmenting a complex drawing by hand took an engineer around 30 minutes; the same task now takes under 400 ms.</div>
               </div>
               <div className="impact-item">
                 <div className="impact-mark">▸</div>

@@ -203,7 +203,7 @@ export default function Home() {
                     <div className="proj-title proj-title--logo">
                       <img
                         className="proj-logo proj-logo--drawmind"
-                        src="/assets/drawmind/drawmind-logo.webp"
+                        src="/assets/drawmind/drawmind-logo.png"
                         alt="DrawMind"
                         loading="lazy"
                         decoding="async"
@@ -234,7 +234,7 @@ export default function Home() {
                 <article className="proj-card proj-card--redorange">
                   <img className="proj-card-bg" src="/assets/trynectar/trynectar-thumbnail.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" />
                                                       <div className="proj-top">
-                    <div className="proj-title proj-title--logo"><img className="proj-logo proj-logo--trynectar" src="/assets/trynectar/trynectar-logo.webp" alt="TryNectar" loading="lazy" decoding="async" /></div>
+                    <div className="proj-title proj-title--logo"><img className="proj-logo proj-logo--trynectar" src="/assets/trynectar/trynectar-logo.png" alt="TryNectar" loading="lazy" decoding="async" /></div>
                     <div className="proj-role">AI ENGINEER</div>
                   </div>
                   <p className="proj-desc">

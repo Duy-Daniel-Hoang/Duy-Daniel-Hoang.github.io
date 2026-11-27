@@ -15,8 +15,8 @@ const NAV_IDS = ["about", "experience", "work", "skills", "contact"];
 const PROJECT_NAMES = ["Flickrz", "DrawMind", "TryNectar", "Bloom"];
 const PROJECTS = [
   { name: "Flickrz", to: "/projects/flickrz", theme: "orange", tags: ["Multi-Agent Orchestration", "LangGraph", "LoRA", "ComfyUI", "FastAPI"], logo: "/assets/flickrz/logo-flickrz.svg", logoClass: "flickrz", thumbnail: "/assets/flickrz/thumbnail.webp" },
-  { name: "DrawMind", to: "/projects/drawmind", theme: "green", tags: ["Object Detection", "RT-DETR", "Domain Adaptation", "CVAT"], logo: "/assets/drawmind/drawmind-logo.webp", logoClass: "drawmind", thumbnail: "/assets/drawmind/drawmind-thumbnail.webp" },
-  { name: "TryNectar", to: "/projects/trynectar", theme: "redorange", tags: ["Multimodal AI", "ComfyUI", "LangGraph", "RunPod"], logo: "/assets/trynectar/trynectar-logo.webp", logoClass: "trynectar", thumbnail: "/assets/trynectar/trynectar-thumbnail.webp" },
+  { name: "DrawMind", to: "/projects/drawmind", theme: "green", tags: ["Object Detection", "RT-DETR", "Domain Adaptation", "CVAT"], logo: "/assets/drawmind/drawmind-logo.png", logoClass: "drawmind", thumbnail: "/assets/drawmind/drawmind-thumbnail.webp" },
+  { name: "TryNectar", to: "/projects/trynectar", theme: "redorange", tags: ["Multimodal AI", "ComfyUI", "LangGraph", "RunPod"], logo: "/assets/trynectar/trynectar-logo.png", logoClass: "trynectar", thumbnail: "/assets/trynectar/trynectar-thumbnail.webp" },
   { name: "Bloom", theme: "blue", tags: ["LangGraph", "RAG", "Multi-Agent", "FastAPI"] },
 ];
 
